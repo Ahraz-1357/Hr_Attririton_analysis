@@ -26,7 +26,7 @@ This project answers those questions in three stages: SQL for the business quest
 
 ## Dataset
 
-- **Source:** IBM HR Analytics Employee Attrition & Performance (Kaggle). It is a fictional dataset created by IBM data scientists, so results show the method, not real company figures.
+- **Source:** HR Analytics Employee Attrition & Performance (Kaggle). It is a fictional dataset, so results show the method, not real company figures.
 - **Size:** 1,470 employees, 35 columns
 - **Key columns:** `Attrition`, `Department`, `JobRole`, `OverTime`, `YearsAtCompany`, `MonthlyIncome`, `JobSatisfaction`, `EnvironmentSatisfaction`, `WorkLifeBalance`, `DistanceFromHome`, `PerformanceRating`, `YearsSinceLastPromotion`
 - Some columns have the same value in every row (such as `EmployeeCount` and `StandardHours`), so I excluded them from the analysis.
